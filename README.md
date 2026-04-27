@@ -1,24 +1,44 @@
 <h1 align="center">Hi 👋, I'm Umangi</h1>
-<h3 align="center">A passionate AI specialist</h3>
+<h3 align="center">AI Specialist | AI Mentor | NextGen AI Coding Educator</h3>
 
 ---
 
 🌟 **About Me**
 
-- 🔭 I’m currently working on full stack projects using **React**, **Node.js**, and **Laravel**
-- 🌱 Currently learning: **Laravel**, **React**
-- 🚀 Passionate about building responsive web apps and scalable backend systems
-- 🎯 Goal: To become a versatile and efficient full stack engineer who builds real-world solutions
+- 🤖 I specialize in building **AI-powered solutions** and real-world intelligent applications  
+- 🧠 Creating and guiding **AI projects** for students and businesses  
+- 🎓 Founder of **NextGen AI Coding Classes** – training future innovators  
+- 🚀 Passionate about simplifying AI and making it practical for everyday use  
+- 🎯 Mission: Empower people with AI skills to build, automate, and grow faster  
 
 ---
 
-💼 **Tech Stack**
+🧠 **AI Expertise**
 
-- **Frontend**: React.js, HTML5, CSS3, JavaScript
-- **Backend**: Node.js, Express.js, Laravel, PHP
-- **Database**: MongoDB, MySQL, SQL Server
-- **Tools & Platforms**: Git, GitHub, VS Code, Postman
-- **Live & Deployment**: Vercel, Netlify, Render
+- AI Tools & Automation (ChatGPT, Generative AI, Workflow Automation)  
+- AI-Based Web Applications  
+- Prompt Engineering & AI Content Systems  
+- Computer Vision & AI Integrations  
+- AI for Business & Marketing Solutions  
+
+---
+
+💼 **AI Projects**
+
+- 🤖 AI Content Generator Systems  
+- 📊 AI Automation for Business Workflows  
+- 🎨 AI-Based Creative Design Tools  
+- 🎥 AI Reel & Video Generation Systems  
+- 🧾 Smart AI Chatbots for Customer Support  
+
+---
+
+🎓 **NextGen AI Coding Classes**
+
+- Learn AI from Basics to Advanced  
+- Real Project-Based Learning  
+- AI for Students, Creators & Businesses  
+- 1:1 Mentorship & Practical Guidance  
 
 ---
 
